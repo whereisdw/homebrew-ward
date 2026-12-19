@@ -1,9 +1,9 @@
 class Ward < Formula
   desc "See what your AI coding agents (Claude Code, Codex) already did on your Mac"
   homepage "https://github.com/whereisdw/ward"
-  url "https://github.com/whereisdw/ward/releases/download/v0.1.4/ward-darwin-arm64.tar.gz"
-  version "0.1.4"
-  sha256 "daec1af9ced0d9b001fddd913c167b8ef77709f1252b192d44d88ec857eb69d6"
+  url "https://github.com/whereisdw/ward/releases/download/v0.1.5/ward-darwin-arm64.tar.gz"
+  version "0.1.5"
+  sha256 "a48f8368d532fb6a23dd4c7b507f996beac2237595bb9db4aa19c9d02076f31e"
   license "MIT"
 
   depends_on arch: :arm64
